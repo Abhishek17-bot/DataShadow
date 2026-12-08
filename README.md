@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DataShadow Web — Zero-Trust Personal Data Architecture
 
 Solution for **SNH-WD-03: DataShadow Web: Zero-Trust Personal Data Architecture**.
@@ -51,3 +52,7 @@ npm start
 ```bash
 npm test
 ```
+=======
+# DataShadow
+DataShadow Web is an advanced privacy-focused web application designed to protect sensitive personal information by minimizing unnecessary data transmission between users and centralized servers. Traditional web applications often send raw user data to remote servers for processing, creating potential privacy and security risks.
+>>>>>>> 1374eac267a31571948c5dfcf698ba63d5550634
